@@ -1,0 +1,25 @@
+﻿namespace WavePoApiSln.Models.MenuMaster
+{
+    public class MenuMasterModel
+    {
+        public int pk_menu_id { get; set; }
+
+        public string menu_name { get; set; }
+        public string menu_icon { get; set; }
+        public string menu_image_url { get; set; }
+
+        public bool menu_status { get; set; }
+        public int menu_display_order { get; set; }
+        public string menu_path { get; set; }
+
+        public int parent_id { get; set; }
+
+        public bool is_deleted { get; set; }     
+
+        public string? created_by { get; set; }
+        public DateTime created_date { get; set; }
+
+        public string? updated_by { get; set; }
+        public DateTime? updated_date { get; set; } 
+    }
+}

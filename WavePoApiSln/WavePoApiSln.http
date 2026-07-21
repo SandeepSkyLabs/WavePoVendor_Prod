@@ -1,0 +1,6 @@
+@WavePoApiSln_HostAddress = http://localhost:5193
+
+GET {{WavePoApiSln_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
